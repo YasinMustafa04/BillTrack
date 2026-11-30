@@ -11,15 +11,31 @@
 
 BillTrack lets small businesses, freelancers and entrepreneurs manage their clients, issue invoices and track payments from a single dashboard. It was built as a portfolio project that follows common professional practices: MVC separation of concerns, dependency injection, strongly typed views, EF Core migrations, validation and async data access.
 
+**BillTrack is available in two editions: a web application and a Windows desktop application.**
+
 ## Screenshots
 
 | Dashboard | Clients |
 |---|---|
 | ![Dashboard](docs/screenshots/dashboard.png) | ![Clients](docs/screenshots/clients.png) |
 
-| Invoices  | Form validation |
+| Invoices | Form validation |
 |---|---|
 | ![Invoices](docs/screenshots/invoices.png) | ![Invoice form](docs/screenshots/invoice-form.png) |
+
+## Desktop Edition
+
+BillTrack also includes a **Windows Desktop Edition**, built with **Photino.NET**.
+
+The desktop version brings the BillTrack experience to Windows users as a standalone desktop application.
+
+**Download:** [BillTrack v1.1.0 — Web & Windows Desktop Edition](https://github.com/YasinMustafa04/BillTrack/releases/tag/v1.1.0)
+
+The Windows x64 packaged application is available in the Release assets:
+
+- `BillTrack-Desktop-win-x64.zip`
+
+Download the ZIP file from the Releases page to get the desktop edition.
 
 ## Features
 
@@ -120,6 +136,7 @@ On the first run the application applies the migrations, creates `billtrack.db` 
 | Database | SQLite |
 | Views | Razor Views (strongly typed) |
 | UI | Bootstrap 5, HTML5, CSS3, JavaScript |
+| Desktop | Windows Desktop application (Photino.NET) |
 | Querying | LINQ |
 | Other | Dependency Injection, Data Annotations, Git and GitHub |
 
